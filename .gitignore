@@ -1,0 +1,25 @@
+# Build output
+*/target/
+
+# Rust formatter backups
+**/*.rs.bk
+
+# Windows debug symbols
+*.pdb
+
+# cargo-mutants
+**/mutants.out*/
+
+# rustc internal crash dumps
+rustc-ice-*.txt
+
+# IDEs
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Executable not allowed.
+Cargo.lock
