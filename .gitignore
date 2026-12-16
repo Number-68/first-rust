@@ -1,6 +1,8 @@
 # Build output
 */target/
 
+/target/
+
 # Rust formatter backups
 **/*.rs.bk
 
